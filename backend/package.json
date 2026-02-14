@@ -1,0 +1,18 @@
+{
+  "name": "websockets-backend",
+  "version": "1.0.0",
+  "description": "Express backend for WebSockets learning",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19"
+  }
+}
