@@ -20,7 +20,7 @@ wss.on('connection', (ws,req) => {
     console.log('New WebSocket connection established')
       clients.add(ws)
     // WebSocket message handler
-      wss.on('message', (data) => {
+      ws.on('message', (data) => {
         const text = data.toString();
         console.log("WS Message received:", text);
         ws.send(`Echo: ${text}`);
